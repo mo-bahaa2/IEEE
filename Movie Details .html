@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duck Cima - Stranger Things</title>
+    <link rel="stylesheet" href="CSS/Movie Details Style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <div class="logo">Duck Cima</div>
+        <nav class="nav">
+            <a href="#" class="nav-item active">Home</a>
+            <a href="Movies and shows.html" class="nav-item">Movies & Shows</a>
+            <a href="Subscription.html" class="nav-item">Subscriptions</a>
+        </nav>
+        <div class="header-icons">
+            <div class="icon"></div>
+            <div class="icon"></div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-text">
+            <h1 class="hero-title">Stranger Things</h1>
+            <p class="hero-description">When a young boy vanishes, a small town uncovers a mystery involving secret
+                experiments, terrifying supernatural forces and one strange little girl.</p>
+        </div>
+        <div class="hero-buttons">
+            <button class="play-btn">
+                <div class="play-icon"></div>
+                Play Now
+            </button>
+            <div class="action-buttons">
+                <button class="action-btn" title="Like">
+                    <div class="like-icon"></div>
+                </button>
+                <button class="action-btn" title="Share">
+                    <div class="share-icon"></div>
+                </button>
+                <button class="action-btn" title="Bookmark">
+                    <div class="bookmark-icon"></div>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="content-left">
+            <!-- Seasons and Episodes -->
+            <div class="card card-small">
+                <h2 class="card-title">Seasons and Episodes</h2>
+
+                <div class="season-section">
+                    <div class="season-header">
+                        <div class="season-info">
+                            <h3 class="season-title">Season 01</h3>
+                            <span class="season-episodes">8 Episodes</span>
+                        </div>
+                        <button class="expand-btn" data-season="1"></button>
+                    </div>
+                    <div class="episodes-container" id="season-1-episodes">
+                        <!-- Episodes will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="season-section">
+                    <div class="season-header">
+                        <div class="season-info">
+                            <h3 class="season-title">Season 02</h3>
+                            <span class="season-episodes">9 Episodes</span>
+                        </div>
+                        <button class="expand-btn expanded" data-season="2"></button>
+                    </div>
+                    <div class="episodes-container expanded" id="season-2-episodes">
+                        <div class="episode">
+                            <div class="episode-number">01</div>
+                            <div class="episode-thumbnail">
+                                <div class="play-overlay">
+                                    <div class="play-circle"></div>
+                                </div>
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-header">
+                                    <h4 class="episode-title">Chapter One: MADMAX</h4>
+                                    <div class="episode-duration">
+                                        <div class="duration-icon"></div>
+                                        <span class="duration-text">48 min</span>
+                                    </div>
+                                </div>
+                                <p class="episode-description">As the town preps for Halloween, a high-scoring rival
+                                    shakes things up in the arcade, and a suspicious government agent shows up at
+                                    Hopper's door.</p>
+                            </div>
+                        </div>
+
+                        <div class="episode">
+                            <div class="episode-number">02</div>
+                            <div class="episode-thumbnail">
+                                <div class="play-overlay">
+                                    <div class="play-circle"></div>
+                                </div>
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-header">
+                                    <h4 class="episode-title">Chapter Two: Trick or Treat, Freak</h4>
+                                    <div class="episode-duration">
+                                        <div class="duration-icon"></div>
+                                        <span class="duration-text">56 min</span>
+                                    </div>
+                                </div>
+                                <p class="episode-description">After Will sees something terrible on trick-or-treat
+                                    night, Mike wonders whether Eleven's still out there. Nancy wrestles with the truth
+                                    about Barb.</p>
+                            </div>
+                        </div>
+
+                        <div class="episode">
+                            <div class="episode-number">03</div>
+                            <div class="episode-thumbnail">
+                                <div class="play-overlay">
+                                    <div class="play-circle"></div>
+                                </div>
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-header">
+                                    <h4 class="episode-title">Chapter Three: The Pollywog</h4>
+                                    <div class="episode-duration">
+                                        <div class="duration-icon"></div>
+                                        <span class="duration-text">52 min</span>
+                                    </div>
+                                </div>
+                                <p class="episode-description">Dustin adopts a strange new pet, and Eleven goes
+                                    shopping. A well-meaning Bob urges Will to stand up to his fears.</p>
+                            </div>
+                        </div>
+
+                        <div class="episode">
+                            <div class="episode-number">04</div>
+                            <div class="episode-thumbnail">
+                                <div class="play-overlay">
+                                    <div class="play-circle"></div>
+                                </div>
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-header">
+                                    <h4 class="episode-title">Chapter Four: Will the Wise</h4>
+                                    <div class="episode-duration">
+                                        <div class="duration-icon"></div>
+                                        <span class="duration-text">51 min</span>
+                                    </div>
+                                </div>
+                                <p class="episode-description">An ominous discovery at Hawkins Lab sends Hopper on a
+                                    mission to uncover the truth. Eleven makes a plan to break in.</p>
+                            </div>
+                        </div>
+
+                        <div class="episode">
+                            <div class="episode-number">05</div>
+                            <div class="episode-thumbnail">
+                                <div class="play-overlay">
+                                    <div class="play-circle"></div>
+                                </div>
+                            </div>
+                            <div class="episode-info">
+                                <div class="episode-header">
+                                    <h4 class="episode-title">Chapter Five: Dig Dug</h4>
+                                    <div class="episode-duration">
+                                        <div class="duration-icon"></div>
+                                        <span class="duration-text">53 min</span>
+                                    </div>
+                                </div>
+                                <p class="episode-description">Nancy and Jonathan swap conspiracy theories with a
+                                    Russian scientist. Dr. Owens suffers a serious setback. Eleven questions Kali's
+                                    methods.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="season-section">
+                    <div class="season-header">
+                        <div class="season-info">
+                            <h3 class="season-title">Season 03</h3>
+                            <span class="season-episodes">8 Episodes</span>
+                        </div>
+                        <button class="expand-btn" data-season="3"></button>
+                    </div>
+                    <div class="episodes-container" id="season-3-episodes">
+                        <!-- Episodes will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="season-section">
+                    <div class="season-header">
+                        <div class="season-info">
+                            <h3 class="season-title">Season 04</h3>
+                            <span class="season-episodes">9 Episodes</span>
+                        </div>
+                        <button class="expand-btn" data-season="4"></button>
+                    </div>
+                    <div class="episodes-container" id="season-4-episodes">
+                        <!-- Episodes will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Description -->
+            <div class="card">
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>📖</span>
+                        Description
+                    </div>
+                    <div class="info-value" style="font-weight: 500;">When a young boy vanishes, a small town uncovers a
+                        mystery involving secret experiments, terrifying supernatural forces and one strange little
+                        girl.</div>
+                </div>
+            </div>
+
+            <!-- Cast -->
+            <div class="card">
+                <div class="cast-header">
+                    <div class="info-header">
+                        <span>👥</span>
+                        Cast
+                    </div>
+                    <div class="cast-nav">
+                        <button class="nav-arrow prev" id="cast-prev"></button>
+                        <button class="nav-arrow next" id="cast-next"></button>
+                    </div>
+                </div>
+                <div class="cast-container">
+                    <div class="cast-grid" id="cast-grid">
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=87&h=89&fit=crop&crop=face')"
+                            title="Millie Bobby Brown as Eleven"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=87&h=89&fit=crop&crop=face')"
+                            title="Finn Wolfhard as Mike Wheeler"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=87&h=89&fit=crop&crop=face')"
+                            title="Gaten Matarazzo as Dustin Henderson"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=87&h=89&fit=crop&crop=face')"
+                            title="Caleb McLaughlin as Lucas Sinclair"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=87&h=89&fit=crop&crop=face')"
+                            title="Sadie Sink as Max Mayfield"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=87&h=89&fit=crop&crop=face')"
+                            title="Natalia Dyer as Nancy Wheeler"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=87&h=89&fit=crop&crop=face')"
+                            title="Charlie Heaton as Jonathan Byers"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=87&h=89&fit=crop&crop=face')"
+                            title="Joe Keery as Steve Harrington"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1494790108755-2616c2b4b1a1?w=87&h=89&fit=crop&crop=face')"
+                            title="Maya Hawke as Robin Buckley"></div>
+                        <div class="cast-member"
+                            style="background-image: url('https://images.unsplash.com/photo-1552058544-f2b08422138a?w=87&h=89&fit=crop&crop=face')"
+                            title="David Harbour as Jim Hopper"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews -->
+            <div class="card">
+                <div class="reviews-header">
+                    <div class="info-header">
+                        <span>⭐</span>
+                        Reviews
+                    </div>
+                    <button class="add-review-btn">
+                        <div class="add-icon"></div>
+                        Add Your Review
+                    </button>
+                </div>
+                <div class="reviews-container">
+                    <div class="reviews-grid" id="reviews-grid">
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Aniket Roy</h4>
+                                    <p>From India</p>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="rating-stars">
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-empty"></div>
+                                    </div>
+                                    <span class="rating-number">4.5</span>
+                                </div>
+                            </div>
+                            <p class="review-text">This show was recommended to me by a very dear friend. The nostalgic
+                                80s vibe combined with supernatural horror creates something truly special that keeps
+                                you hooked.</p>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Sarah Mitchell</h4>
+                                    <p>From USA</p>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="rating-stars">
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                    </div>
+                                    <span class="rating-number">5</span>
+                                </div>
+                            </div>
+                            <p class="review-text">Absolutely phenomenal series! The character development,
+                                storytelling, and 80s nostalgia make this a masterpiece. Can't wait for the next season!
+                            </p>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Marcus Johnson</h4>
+                                    <p>From UK</p>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="rating-stars">
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-empty"></div>
+                                    </div>
+                                    <span class="rating-number">4.0</span>
+                                </div>
+                            </div>
+                            <p class="review-text">Great blend of horror and coming-of-age drama. Some seasons are
+                                stronger than others, but overall it's a fantastic watch with excellent performances.
+                            </p>
+                        </div>
+                        <div class="review-card">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <h4>Emma Chen</h4>
+                                    <p>From Canada</p>
+                                </div>
+                                <div class="review-rating">
+                                    <div class="rating-stars">
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                        <div class="star star-fill"></div>
+                                    </div>
+                                    <span class="rating-number">5</span>
+                                </div>
+                            </div>
+                            <p class="review-text">The Duffer Brothers created something truly special here. Perfect mix
+                                of supernatural thriller and heartfelt friendship story. Eleven is an iconic character!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reviews-pagination">
+                    <button class="nav-arrow prev" id="reviews-prev"></button>
+                    <div class="pagination-indicators">
+                        <div class="indicator active"></div>
+                        <div class="indicator"></div>
+                    </div>
+                    <button class="nav-arrow next" id="reviews-next"></button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Sidebar -->
+        <div class="content-right">
+            <div class="card">
+                <!-- Released Year -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>📅</span>
+                        Released Year
+                    </div>
+                    <div class="info-value">2016</div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Available Languages -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>🌐</span>
+                        Available Languages
+                    </div>
+                    <div class="tags">
+                        <span class="tag">English</span>
+                        <span class="tag">Hindi</span>
+                        <span class="tag">Tamil</span>
+                        <span class="tag">Telugu</span>
+                        <span class="tag">Kannada</span>
+                        <span class="tag">Spanish</span>
+                        <span class="tag">French</span>
+                        <span class="tag">German</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Ratings -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>⭐</span>
+                        Ratings
+                    </div>
+                    <div class="ratings-grid">
+                        <div class="rating-card">
+                            <div class="rating-source">IMDb</div>
+                            <div class="rating-value">
+                                <div class="rating-stars">
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-empty"></div>
+                                </div>
+                                <span class="rating-number">8.7</span>
+                            </div>
+                        </div>
+                        <div class="rating-card">
+                            <div class="rating-source">Duck Cima</div>
+                            <div class="rating-value">
+                                <div class="rating-stars">
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                    <div class="star star-fill"></div>
+                                </div>
+                                <span class="rating-number">4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Genres -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>🎭</span>
+                        Genres
+                    </div>
+                    <div class="tags">
+                        <span class="tag">Sci-Fi</span>
+                        <span class="tag">Horror</span>
+                        <span class="tag">Drama</span>
+                        <span class="tag">Thriller</span>
+                        <span class="tag">Mystery</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Director -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>🎬</span>
+                        Director
+                    </div>
+                    <div class="person-card">
+                        <div class="person-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=47&h=50&fit=crop&crop=face')">
+                        </div>
+                        <div class="person-info">
+                            <h4>The Duffer Brothers</h4>
+                            <p>From USA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Music -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>🎵</span>
+                        Music
+                    </div>
+                    <div class="person-card">
+                        <div class="person-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=47&h=50&fit=crop&crop=face')">
+                        </div>
+                        <div class="person-info">
+                            <h4>Kyle Dixon & Michael Stein</h4>
+                            <p>From USA</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 24px;">
+                <!-- Streaming Info -->
+                <div class="info-section">
+                    <div class="info-header">
+                        <span>📺</span>
+                        Streaming Platform
+                    </div>
+                    <div class="person-card">
+                        <div class="person-image"
+                            style="background: linear-gradient(45deg, #E50000, #ff4444); display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 10px;">
+                            NETFLIX
+                        </div>
+                        <div class="person-info">
+                            <h4>Netflix Original</h4>
+                            <p>4 Seasons Available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <div class="cta-section">
+        <div class="cta-background">
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+            <div class="cta-bg-image"></div>
+        </div>
+        <div class="cta-fade"></div>
+        <div class="cta-content">
+            <h2 class="cta-title">Start your free trial today!</h2>
+            <p class="cta-description">This is a clear and concise call to action that encourages users to sign up for a
+                free trial of Duck Cima.</p>
+        </div>
+        <button class="cta-btn">Start a Free Trial</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <div class="footer-column">
+                <h3>Home</h3>
+                <a href="#">Categories</a>
+                <a href="#">Devices</a>
+                <a href="#">Pricing</a>
+                <a href="#">FAQ</a>
+            </div>
+            <div class="footer-column">
+                <h3>Movies</h3>
+                <a href="#">Genres</a>
+                <a href="#">Trending</a>
+                <a href="#">New Release</a>
+                <a href="#">Popular</a>
+            </div>
+            <div class="footer-column">
+                <h3>Shows</h3>
+                <a href="#">Genres</a>
+                <a href="#">Trending</a>
+                <a href="#">New Release</a>
+                <a href="#">Popular</a>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-column">
+                <h3>Subscription</h3>
+                <a href="#">Plans</a>
+                <a href="#">Features</a>
+            </div>
+            <div class="footer-column">
+                <h3>Connect With Us</h3>
+                <div class="social-icons">
+                    <div class="social-icon" title="Facebook">📘</div>
+                    <div class="social-icon" title="Twitter">🐦</div>
+                    <div class="social-icon" title="Instagram">📷</div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>@2025 Duck Cima, All Rights Reserved</p>
+            <div class="footer-legal">
+                <a href="#">Terms of Use</a>
+                <div class="footer-divider"></div>
+                <a href="#">Privacy Policy</a>
+                <div class="footer-divider"></div>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Enhanced JavaScript for better interactivity
+        document.addEventListener('DOMContentLoaded', function () {
+            // Season expand/collapse functionality
+            const expandButtons = document.querySelectorAll('.expand-btn');
+            expandButtons.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    const seasonNumber = this.dataset.season;
+                    const episodesContainer = document.getElementById(`season-${seasonNumber}-episodes`);
+
+                    if (episodesContainer) {
+                        this.classList.toggle('expanded');
+                        episodesContainer.classList.toggle('expanded');
+                    }
+                });
+            });
+
+            // Like button functionality
+            const likeBtn = document.querySelector('.like-icon');
+            if (likeBtn) {
+                likeBtn.addEventListener('click', function () {
+                    this.classList.toggle('liked');
+                });
+            }
+
+            // Cast carousel functionality
+            let castCurrentIndex = 0;
+            const castGrid = document.getElementById('cast-grid');
+            const castPrev = document.getElementById('cast-prev');
+            const castNext = document.getElementById('cast-next');
+            const castMembers = document.querySelectorAll('.cast-member');
+            const visibleCastMembers = 8;
+            const maxCastIndex = Math.max(0, castMembers.length - visibleCastMembers);
+
+            function updateCastCarousel() {
+                const translateX = -castCurrentIndex * (87 + 10); // member width + gap
+                castGrid.style.transform = `translateX(${translateX}px)`;
+            }
+
+            castPrev.addEventListener('click', function () {
+                castCurrentIndex = Math.max(0, castCurrentIndex - 1);
+                updateCastCarousel();
+            });
+
+            castNext.addEventListener('click', function () {
+                castCurrentIndex = Math.min(maxCastIndex, castCurrentIndex + 1);
+                updateCastCarousel();
+            });
+
+            // Reviews carousel functionality
+            let reviewsCurrentIndex = 0;
+            const reviewsGrid = document.getElementById('reviews-grid');
+            const reviewsPrev = document.getElementById('reviews-prev');
+            const reviewsNext = document.getElementById('reviews-next');
+            const reviewCards = document.querySelectorAll('.review-card');
+            const indicators = document.querySelectorAll('.indicator');
+            const visibleReviews = 2;
+            const maxReviewIndex = Math.max(0, reviewCards.length - visibleReviews);
+
+            function updateReviewsCarousel() {
+                const translateX = -reviewsCurrentIndex * (50 + 1); // 50% width + gap
+                reviewsGrid.style.transform = `translateX(${translateX}%)`;
+
+                // Update indicators
+                indicators.forEach((indicator, index) => {
+                    indicator.classList.toggle('active', Math.floor(reviewsCurrentIndex / 2) === index);
+                });
+            }
+
+            reviewsPrev.addEventListener('click', function () {
+                reviewsCurrentIndex = Math.max(0, reviewsCurrentIndex - 2);
+                updateReviewsCarousel();
+            });
+
+            reviewsNext.addEventListener('click', function () {
+                reviewsCurrentIndex = Math.min(maxReviewIndex, reviewsCurrentIndex + 2);
+                updateReviewsCarousel();
+            });
+
+            // Indicator click functionality
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', function () {
+                    reviewsCurrentIndex = index * 2;
+                    updateReviewsCarousel();
+                });
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    // Add active class logic here if needed
+                });
+            });
+
+            // Enhanced hover effects for episodes
+            const episodes = document.querySelectorAll('.episode');
+            episodes.forEach(episode => {
+                episode.addEventListener('click', function () {
+                    // Simulate episode play
+                    const playOverlay = this.querySelector('.play-overlay');
+                    playOverlay.style.background = 'rgba(229, 0, 0, 1)';
+                    setTimeout(() => {
+                        playOverlay.style.background = 'rgba(0, 0, 0, 0.6)';
+                    }, 200);
+
+                    console.log('Playing episode:', this.querySelector('.episode-title').textContent);
+                });
+            });
+
+            // Add review button functionality
+            const addReviewBtn = document.querySelector('.add-review-btn');
+            addReviewBtn.addEventListener('click', function () {
+                alert('Review form would open here!');
+            });
+
+            // Play button functionality
+            const playBtns = document.querySelectorAll('.play-btn, .cta-btn');
+            playBtns.forEach(btn => {
+                btn.addEventListener('click', function () {
+                    console.log('Playing content...');
+                    // Add actual play functionality here
+                });
+            });
+
+            // Social icon functionality
+            const socialIcons = document.querySelectorAll('.social-icon');
+            socialIcons.forEach(icon => {
+                icon.addEventListener('click', function () {
+                    const title = this.getAttribute('title');
+                    console.log(`Opening ${title}...`);
+                });
+            });
+
+            // Tag interaction
+            const tags = document.querySelectorAll('.tag');
+            tags.forEach(tag => {
+                tag.addEventListener('click', function () {
+                    console.log('Filtering by:', this.textContent);
+                    // Add filtering functionality here
+                });
+            });
+
+            // Navbar icon functionality
+            const navIcons = document.querySelectorAll('.nav-icon');
+            navIcons.forEach((icon, index) => {
+                icon.addEventListener('click', function () {
+                    if (index === 0) {
+                        console.log('Opening search...');
+                    } else {
+                        console.log('Opening profile...');
+                    }
+                });
+            });
+
+            // Auto-play hero video simulation (placeholder)
+            const heroSection = document.querySelector('.hero');
+            let heroAutoplay = setInterval(() => {
+                heroSection.style.filter = 'brightness(1.1)';
+                setTimeout(() => {
+                    heroSection.style.filter = 'brightness(1)';
+                }, 100);
+            }, 5000);
+
+            // Clear interval when page is not visible
+            document.addEventListener('visibilitychange', function () {
+                if (document.hidden) {
+                    clearInterval(heroAutoplay);
+                } else {
+                    heroAutoplay = setInterval(() => {
+                        heroSection.style.filter = 'brightness(1.1)';
+                        setTimeout(() => {
+                            heroSection.style.filter = 'brightness(1)';
+                        }, 100);
+                    }, 5000);
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

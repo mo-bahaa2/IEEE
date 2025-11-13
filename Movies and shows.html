@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movies & Shows</title>
+    <link rel="stylesheet" href="CSS/Movies and shows Style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">Duck Cima</div>
+            <nav class="nav">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="Movies and shows.html" class="nav-item active">Movies & Shows</a>
+                <a href="Subscription.html" class="nav-item">Subscriptions</a>
+            </nav>
+            <div class="header-icons">
+                <div class="icon"></div>
+                <div class="icon"></div>
+            </div>
+        </header>
+
+
+    <div class="slideshow">
+      <!-- Slide 1 -->
+      <div
+        class="slide active"
+        style="background-image: url('/assets/avengers.jpg')"
+      >
+        <div class="hero-content">
+          <h2 class="hero-title">Avengers : Endgame</h2>
+          <p class="hero-desc">
+            With the help of remaining allies, the Avengers must assemble once
+            more in order to undo Thanos’s actions and restore balance to the
+            universe.
+          </p>
+          <div class="actions">
+            <button class="btn btn-play">
+              <svg viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              <a href="./Movie Details .html">Play Now</a>
+            
+            </button>
+            <button class="btn-icon btn-add">
+              <svg viewBox="0 0 24 24" class="add-icon">
+                <path
+                  d="M12 5v14M5 12h14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" class="check-icon">
+                <path
+                  d="M5 12l5 5L20 7"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  fill="none"
+                />
+              </svg>
+            </button>
+            <button class="btn-icon btn-like">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div
+        class="slide"
+        style="
+          background-image: url('https://cdn.mos.cms.futurecdn.net/aHA6k5FFY3XTTKxgCKLo4X.jpg');
+        "
+      >
+        <div class="hero-content">
+          <h2 class="hero-title">Spider-Man : Far From Home</h2>
+          <p class="hero-desc">
+            Peter Parker goes on a school trip to Europe and faces new threats
+            in the wake of Endgame.
+          </p>
+          <div class="actions">
+            <button class="btn btn-play" >
+              <svg viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z" fill="currentColor" />
+              </svg>
+              Play Now
+            </button>
+            <button class="btn-icon btn-add">
+              <svg viewBox="0 0 24 24" class="add-icon">
+                <path
+                  d="M12 5v14M5 12h14"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+              <svg viewBox="0 0 24 24" class="check-icon">
+                <path
+                  d="M5 12l5 5L20 7"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  fill="none"
+                />
+              </svg>
+            </button>
+            <button class="btn-icon btn-like">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Arrows -->
+      <button class="arrow left">
+        <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" /></svg>
+      </button>
+      <button class="arrow right">
+        <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" /></svg>
+      </button>
+
+      <!-- Dots -->
+      <div class="dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Movies Section -->
+      <div class="content-category">
+        <div class="category-label">
+          <span>Movies</span>
+        </div>
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Our Genres</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Action -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/action1.png" alt="Action" />
+                <img src="assets/action2.png" alt="Action" />
+                <img src="assets/action3.png" alt="Action" />
+                <img src="assets/action4.png" alt="Action" />
+              </div>
+              <span class="genre-name">Action</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Adventure -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/adventure1.png" alt="Adventure" />
+                <img src="assets/adventure2.png" alt="Adventure" />
+                <img src="assets/adventure3.png" alt="Adventure" />
+                <img src="assets/adventure4.png" alt="Adventure" />
+              </div>
+              <span class="genre-name">Adventure</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Comedy -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/comedy1.png" alt="Comedy" />
+                <img src="assets/comedy2.png" alt="Comedy" />
+                <img src="assets/comedy3.png" alt="Comedy" />
+                <img src="assets/comedy4.png" alt="Comedy" />
+              </div>
+              <span class="genre-name">Comedy</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Drama -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/drama1.png" alt="Drama" />
+                <img src="assets/drama2.png" alt="Drama" />
+                <img src="assets/drama3.png" alt="Drama" />
+                <img src="assets/drama4.png" alt="Drama" />
+              </div>
+              <span class="genre-name">Drama</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Horror -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/horror1.png" alt="Horror" />
+                <img src="assets/horror2.png" alt="Horror" />
+                <img src="assets/horror3.png" alt="Horror" />
+                <img src="assets/horror4.png" alt="Horror" />
+              </div>
+              <span class="genre-name">Horror</span>
+              <span class="arrow-icon">→</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Popular Top 10 Section -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Popular Top 10 In Genres</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Action Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/top10/action1.png" alt="Action" />
+                <img src="assets/top10/action2.png" alt="Action" />
+                <img src="assets/top10/action3.png" alt="Action" />
+                <img src="assets/top10/action4.png" alt="Action" />
+              </div>
+              <span class="genre-name">Action</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Adventure Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/top10/adventure1.png" alt="Adventure" />
+                <img src="assets/top10/adventure2.png" alt="Adventure" />
+                <img src="assets/top10/adventure3.png" alt="Adventure" />
+                <img src="assets/top10/adventure4.png" alt="Adventure" />
+              </div>
+              <span class="genre-name">Adventure</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Comedy Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/top10/comedy1.png" alt="Comedy" />
+                <img src="assets/top10/comedy2.png" alt="Comedy" />
+                <img src="assets/top10/comedy3.png" alt="Comedy" />
+                <img src="assets/top10/comedy4.png" alt="Comedy" />
+              </div>
+              <span class="genre-name">Comedy</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Drama Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/top10/drama1.png" alt="Drama" />
+                <img src="assets/top10/drama2.png" alt="Drama" />
+                <img src="assets/top10/drama3.png" alt="Drama" />
+                <img src="assets/top10/drama4.png" alt="Drama" />
+              </div>
+              <span class="genre-name">Drama</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Trending Now Section -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Trending Now</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Trending Movies -->
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img src="assets/trending/morphius.png" alt="Morphius" />
+                <div class="movie-info">
+                  <span class="duration">1h 30min</span>
+                  <span class="views">2k</span>
+                </div>
+                <span class="arrow-icon">→</span>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img src="assets/trending/bhaaijaan.png" alt="Bhaai Jaan" />
+                <div class="movie-info">
+                  <span class="duration">1h 57min</span>
+                  <span class="views">1.5k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/trending/suraj.png"
+                  alt="Suraj Pe Mangal Bhari"
+                />
+                <div class="movie-info">
+                  <span class="duration">2h 10min</span>
+                  <span class="views">1.8k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img src="assets/trending/pathan.png" alt="Pathan" />
+                <div class="movie-info">
+                  <span class="duration">2h 20min</span>
+                  <span class="views">3k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img src="assets/trending/antman.png" alt="Ant-Man" />
+                <div class="movie-info">
+                  <span class="duration">1h 42min</span>
+                  <span class="views">5k</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+
+      <!-- Shows Section -->
+      <div class="content-category">
+        <div class="category-label">
+          <span>Shows</span>
+        </div>
+
+        <!-- Shows Genres -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Our Genres</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Action Shows -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/shows/action1.png" alt="Action Shows" />
+                <img src="assets/shows/action2.png" alt="Action Shows" />
+                <img src="assets/shows/action3.png" alt="Action Shows" />
+                <img src="assets/shows/action4.png" alt="Action Shows" />
+              </div>
+              <span class="genre-name">Action</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Adventure Shows -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/shows/adventure1.png" alt="Adventure Shows" />
+                <img src="assets/shows/adventure2.png" alt="Adventure Shows" />
+                <img src="assets/shows/adventure3.png" alt="Adventure Shows" />
+                <img src="assets/shows/adventure4.png" alt="Adventure Shows" />
+              </div>
+              <span class="genre-name">Adventure</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Comedy Shows -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/shows/comedy1.png" alt="Comedy Shows" />
+                <img src="assets/shows/comedy2.png" alt="Comedy Shows" />
+                <img src="assets/shows/comedy3.png" alt="Comedy Shows" />
+                <img src="assets/shows/comedy4.png" alt="Comedy Shows" />
+              </div>
+              <span class="genre-name">Comedy</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Drama Shows -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/shows/drama1.png" alt="Drama Shows" />
+                <img src="assets/shows/drama2.png" alt="Drama Shows" />
+                <img src="assets/shows/drama3.png" alt="Drama Shows" />
+                <img src="assets/shows/drama4.png" alt="Drama Shows" />
+              </div>
+              <span class="genre-name">Drama</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Horror Shows -->
+            <a href="#" class="genre-card">
+              <div class="genre-grid">
+                <img src="assets/shows/horror1.png" alt="Horror Shows" />
+                <img src="assets/shows/horror2.png" alt="Horror Shows" />
+                <img src="assets/shows/horror3.png" alt="Horror Shows" />
+                <img src="assets/shows/horror4.png" alt="Horror Shows" />
+              </div>
+              <span class="genre-name">Horror</span>
+              <span class="arrow-icon">→</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Shows Popular Top 10 -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Popular Top 10 In Genres</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Action Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/shows/top10/action1.png" alt="Action Shows" />
+                <img src="assets/shows/top10/action2.png" alt="Action Shows" />
+                <img src="assets/shows/top10/action3.png" alt="Action Shows" />
+                <img src="assets/shows/top10/action4.png" alt="Action Shows" />
+              </div>
+              <span class="genre-name">Action</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Adventure Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img
+                  src="assets/shows/top10/adventure1.png"
+                  alt="Adventure Shows"
+                />
+                <img
+                  src="assets/shows/top10/adventure2.png"
+                  alt="Adventure Shows"
+                />
+                <img
+                  src="assets/shows/top10/adventure3.png"
+                  alt="Adventure Shows"
+                />
+                <img
+                  src="assets/shows/top10/adventure4.png"
+                  alt="Adventure Shows"
+                />
+              </div>
+              <span class="genre-name">Adventure</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Comedy Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/shows/top10/comedy1.png" alt="Comedy Shows" />
+                <img src="assets/shows/top10/comedy2.png" alt="Comedy Shows" />
+                <img src="assets/shows/top10/comedy3.png" alt="Comedy Shows" />
+                <img src="assets/shows/top10/comedy4.png" alt="Comedy Shows" />
+              </div>
+              <span class="genre-name">Comedy</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+
+            <!-- Drama Top 10 -->
+            <a href="#" class="genre-card top-10">
+              <div class="genre-grid">
+                <img src="assets/shows/top10/drama1.png" alt="Drama Shows" />
+                <img src="assets/shows/top10/drama2.png" alt="Drama Shows" />
+                <img src="assets/shows/top10/drama3.png" alt="Drama Shows" />
+                <img src="assets/shows/top10/drama4.png" alt="Drama Shows" />
+              </div>
+              <span class="genre-name">Drama</span>
+              <span class="top-10-badge">Top 10 In</span>
+              <span class="arrow-icon">→</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Trending Now Section -->
+        <section class="content-section">
+          <div class="section-header">
+            <h2>Trending Now</h2>
+          </div>
+          <div class="movie-row">
+            <!-- Trending Shows -->
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/shows/trending/strangerthings.png"
+                  alt="Stranger Things"
+                />
+                <div class="movie-info">
+                  <span class="duration">45min</span>
+                  <span class="views">2.5k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/shows/trending/moneyheist.png"
+                  alt="Wednesday"
+                />
+                <div class="movie-info">
+                  <span class="duration">50min</span>
+                  <span class="views">1.8k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/shows/trending/lucifer.png"
+                  alt="The Last of Us"
+                />
+                <div class="movie-info">
+                  <span class="duration">55min</span>
+                  <span class="views">3.2k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/shows/trending/thegrayman.png"
+                  alt="House of the Dragon"
+                />
+                <div class="movie-info">
+                  <span class="duration">1h</span>
+                  <span class="views">2.8k</span>
+                </div>
+              </div>
+            </a>
+
+            <a href="#" class="movie-card">
+              <div class="movie-poster">
+                <img
+                  src="assets/shows/trending/peaky.png"
+                  alt="The Mandalorian"
+                />
+                <div class="movie-info">
+                  <span class="duration">45min</span>
+                  <span class="views">2.1k</span>
+                </div>
+              </div>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="cta-banner">
+        <h2>Start your free trial today!</h2>
+        <button class="btn">Start a Free Trial</button>
+      </div>
+
+      <div class="footer-content">
+        <div class="footer-links">
+          <div class="footer-column">
+            <h3>Guide</h3>
+            <a href="#">Categories</a>
+            <a href="#">Devices</a>
+            <a href="#">Pricing</a>
+            <a href="#">FAQ</a>
+          </div>
+          <div class="footer-column">
+            <h3>Movies</h3>
+            <a href="#">Trending</a>
+            <a href="#">Popular</a>
+            <a href="#">Upcoming</a>
+            <a href="#">Top Rated</a>
+          </div>
+          <div class="footer-column">
+            <h3>Shows</h3>
+            <a href="#">Trending</a>
+            <a href="#">Popular</a>
+            <a href="#">Upcoming</a>
+            <a href="#">Top Rated</a>
+          </div>
+          <div class="footer-column">
+            <h3>Support</h3>
+            <a href="#">Contact Us</a>
+            <a href="#">Help Center</a>
+            <a href="#">About Us</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-container">
+          <div class="copyright">
+            <p>&copy; 2025 Duck Cima. All rights reserved.</p>
+          </div>
+          <div class="legal-links">
+            <a href="#">Privacy Policy</a>
+            <span class="separator">|</span>
+            <a href="#">Terms of Service</a>
+            <span class="separator">|</span>
+            <a href="#">Cookie Preferences</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="JS/script.js"></script>
+  </body>
+</html>
